@@ -1,0 +1,321 @@
+@import "tailwindcss";
+
+:root {
+  /* Фирменная палитра ООО «Русконбельт» (rusconbelt.ru) */
+  --brand-blue: #006FAE;
+  --brand-blue-hover: #075683;
+  --brand-cyan: #1F8FCF;
+  --brand-cyan-light: #63C5FA;
+  --brand-tint: #EBF4F9;
+  --brand-tint-strong: #CAE0EC;
+
+  --bg-canvas: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EBF4F9;
+  --border-subtle: #E2EAF1;
+  --border-strong: #BFD0DF;
+
+  --bg-ink: #0B1622;
+  --bg-ink-elevated: #162433;
+  --bg-footer: #181C20;
+  --border-ink: #2A323A;
+
+  --text-primary: #0B1622;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-on-ink: #F8FAFC;
+  --text-on-ink-muted: #C6C6C6;
+
+  --accent: #006FAE;
+  --accent-hover: #075683;
+  --accent-soft: #EBF4F9;
+  --accent-border: #CAE0EC;
+  --accent-on-ink: #63C5FA;
+
+  --success: #14AB0D;
+  --success-soft: #F0FDF4;
+  --success-border: #BBF7D0;
+
+  --danger: #D60000;
+  --danger-soft: #FEF2F2;
+  --danger-border: #FECACA;
+
+  --warning: #B45309;
+  --warning-soft: #FFFBEB;
+  --warning-border: #FDE68A;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--bg-ink);
+  --color-ink-elevated: var(--bg-ink-elevated);
+  --color-brand: var(--brand-blue);
+  --color-brand-hover: var(--brand-blue-hover);
+  --color-brand-cyan: var(--brand-cyan);
+  --color-brand-tint: var(--brand-tint);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-onest), "Onest", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+body {
+  font-family: var(--font-onest), "Onest", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: #006FAE;
+  color: #FFFFFF;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8CAD8;
+  border: 2px solid #F1F5F9;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #006FAE;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    width: auto;
+    justify-content: center;
+  }
+}
+
+@layer components {
+  .floating-nav {
+    background-color: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(0, 111, 174, 0.14);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 8px 32px rgba(9, 28, 44, 0.08);
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--brand-blue);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    padding: 0.6875rem 1.25rem;
+    transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), transform 180ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 180ms ease;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--brand-blue-hover);
+    box-shadow: 0 8px 20px rgba(0, 111, 174, 0.22);
+  }
+
+  .btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--bg-ink);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    padding: 0.6875rem 1.25rem;
+    transition: background-color 180ms ease, transform 180ms ease;
+    cursor: pointer;
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--brand-blue);
+  }
+
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-strong);
+    font-weight: 500;
+    border-radius: 0.5rem;
+    padding: 0.625rem 1.125rem;
+    transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+    cursor: pointer;
+  }
+
+  .btn-outline:hover {
+    border-color: var(--brand-blue);
+    background-color: var(--brand-tint);
+    color: var(--brand-blue-hover);
+  }
+
+  .btn-outline-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-weight: 500;
+    border-radius: 0.5rem;
+    padding: 0.625rem 1.125rem;
+    transition: background-color 180ms ease, border-color 180ms ease;
+    cursor: pointer;
+  }
+
+  .btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.72);
+  }
+
+  /* Pill-кнопка (референсы Baukit / Yucca Packing) */
+  .btn-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+    cursor: pointer;
+  }
+
+  /* Индустриальная кнопка со скошенным правым верхним углом (референс Kraftline) */
+  .btn-chamfer {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    border-radius: 0;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%);
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+    cursor: pointer;
+  }
+
+  /* Матовая стеклянная карточка на hero (референс Yucca Packing) */
+  .glass-card {
+    background-color: rgba(9, 28, 44, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-radius: 1rem;
+    transition: background-color 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, transform 220ms ease;
+  }
+
+  .glass-card:hover {
+    background-color: rgba(0, 111, 174, 0.48);
+    border-color: rgba(143, 216, 255, 0.78);
+    transform: translateY(-2px);
+  }
+
+  .bento-card {
+    border: 1px solid var(--border-subtle);
+    border-radius: 1.5rem;
+    transition: border-color 220ms ease, box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1), transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .bento-card:hover {
+    border-color: rgba(0, 111, 174, 0.4);
+    box-shadow: 0 20px 48px rgba(9, 28, 44, 0.09);
+    transform: translateY(-2px);
+  }
+
+  .surface-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.75rem;
+    transition: border-color 200ms ease, box-shadow 200ms ease;
+  }
+
+  .container-page {
+    width: 100%;
+    max-width: 1360px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .container-page {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container-page {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+}
