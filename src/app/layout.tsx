@@ -31,6 +31,19 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
+  ...(process.env.PRIVATE_SITE === 'true'
+    ? {
+        robots: {
+          index: false,
+          follow: false,
+          nocache: true,
+          googleBot: {
+            index: false,
+            follow: false,
+          },
+        },
+      }
+    : {}),
   openGraph: {
     type: 'website',
     locale: 'ru_RU',

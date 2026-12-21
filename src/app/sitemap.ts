@@ -5,6 +5,8 @@ import { PRODUCTS } from '@/data/products';
 import { INDUSTRIES } from '@/data/industries';
 import { ARTICLES, NEWS_ITEMS } from '@/data/company';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE_INFO.siteUrl.replace(/\/$/, '');
   const now = new Date();

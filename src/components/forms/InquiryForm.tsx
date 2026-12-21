@@ -71,6 +71,10 @@ export function InquiryForm({
   }, [initialMessage]);
 
   useEffect(() => {
+    if (process.env.NEXT_PUBLIC_STATIC_EXPORT === 'true') {
+      setFormMode('test');
+      return;
+    }
     let active = true;
     fetch('/api/inquiry')
       .then((res) => res.json())
@@ -118,6 +122,19 @@ export function InquiryForm({
     const clientErrors = validateClient();
     setErrors(clientErrors);
     if (Object.keys(clientErrors).length > 0) {
+      return;
+    }
+
+    if (process.env.NEXT_PUBLIC_STATIC_EXPORT === 'true') {
+      if (website.trim()) return;
+      setTestResult({
+        name: name.trim(),
+        phone: phone.trim() || undefined,
+        email: email.trim() || undefined,
+        city,
+        subject,
+        itemsCount: cartItems?.length ?? 0,
+      });
       return;
     }
 

@@ -1,5 +1,7 @@
 'use client';
 
+import { assetPath } from '@/lib/assetPath';
+
 import Link from 'next/link';
 import { Minus, Plus, ShoppingBag, Trash2 } from 'lucide-react';
 import { useCart } from '@/context/CartContext';
@@ -65,7 +67,7 @@ export function CartClient() {
                   href={`/tovar/${item.slug}`}
                   className="h-24 w-full shrink-0 overflow-hidden rounded-md bg-slate-100 sm:w-28"
                 >
-                  <img src={item.image} alt={item.title} className="h-full w-full object-cover" />
+                  <img src={assetPath(item.image)} alt={item.title} className="h-full w-full object-cover" />
                 </Link>
 
                 <div className="min-w-0 flex-1">

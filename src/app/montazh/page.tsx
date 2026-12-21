@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Check, ShieldCheck } from 'lucide-react';
@@ -46,7 +47,7 @@ export default function MountingPage() {
             </div>
             <div className="min-h-[280px] border-t border-[#1C1C1C] bg-[#1C1C1C] lg:col-span-6 lg:border-l lg:border-t-0">
               <img
-                src={MOUNTING_DATA.image}
+                src={assetPath(MOUNTING_DATA.image)}
                 alt="Выездной инженер сервисной службы выполняет стыковку конвейерной ленты"
                 className="h-full w-full object-cover"
               />

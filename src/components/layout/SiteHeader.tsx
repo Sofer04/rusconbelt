@@ -1,5 +1,7 @@
 'use client';
 
+import { assetPath } from '@/lib/assetPath';
+
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
@@ -440,7 +442,7 @@ export function SiteHeader() {
                   >
                     <div className="aspect-[4/3] overflow-hidden bg-[#EBF4F9]">
                       <img
-                        src={activeCategory.image}
+                        src={assetPath(activeCategory.image)}
                         alt={activeCategory.title}
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]"
                       />

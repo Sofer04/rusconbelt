@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -66,7 +67,7 @@ export default async function ProductDetailPage({
           <div className="lg:col-span-5">
             <div className="flex aspect-[4/3] items-center justify-center overflow-hidden rounded-xl border border-[#E2EAF1] bg-white p-6">
               <img
-                src={product.image}
+                src={assetPath(product.image)}
                 alt={product.title}
                 className="max-h-full max-w-full object-contain"
               />

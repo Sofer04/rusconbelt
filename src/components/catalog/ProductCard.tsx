@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import type { Product } from '@/data/products';
 import { AddToCartButton } from './AddToCartButton';
 import { QuoteButton } from '@/components/forms/QuoteButton';
+import { assetPath } from '@/lib/assetPath';
 
 export function ProductCard({ product }: { product: Product }) {
   return (
@@ -12,7 +13,7 @@ export function ProductCard({ product }: { product: Product }) {
         className="relative flex aspect-[4/3] items-center justify-center overflow-hidden border-b border-[#EBF0F5] bg-white p-5"
       >
         <img
-          src={product.image}
+          src={assetPath(product.image)}
           alt={product.title}
           className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-[1.04]"
           loading="lazy"

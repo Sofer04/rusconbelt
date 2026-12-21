@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -92,7 +93,7 @@ export default function HomePage() {
             <div className="lg:col-span-7">
               <div className="h-full overflow-hidden rounded-2xl border border-[#D5E2EC] bg-[#EEF4F8]">
                 <img
-                  src="/images/hero-conveyor.jpg"
+                  src={assetPath('/images/hero-conveyor.jpg')}
                   alt="Промышленный ленточный конвейер из нержавеющей стали в производственном цехе"
                   className="aspect-[16/10] h-full w-full object-cover sm:aspect-[16/9] lg:aspect-auto lg:min-h-[420px]"
                 />
@@ -149,7 +150,7 @@ export default function HomePage() {
               className="bento-card group relative flex min-h-[340px] flex-col justify-end overflow-hidden bg-[#091C2C] p-7 text-white md:col-span-7 sm:min-h-[400px] sm:p-9"
             >
               <img
-                src="/images/cat-belts.jpg"
+                src={assetPath('/images/cat-belts.jpg')}
                 alt={CATEGORIES[1].title}
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                 loading="lazy"
@@ -193,7 +194,7 @@ export default function HomePage() {
               </div>
               <div className="mt-6 flex h-52 items-center justify-center overflow-hidden p-5 sm:h-56">
                 <img
-                  src={CATEGORIES[2].image}
+                  src={assetPath(CATEGORIES[2].image)}
                   alt={CATEGORIES[2].title}
                   className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-[1.04]"
                   loading="lazy"
@@ -210,7 +211,7 @@ export default function HomePage() {
               >
                 <div className="flex aspect-[16/10] items-center justify-center overflow-hidden border-b border-[#EBF0F5] bg-white p-5">
                   <img
-                    src={cat.image}
+                    src={assetPath(cat.image)}
                     alt={cat.title}
                     className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-[1.04]"
                     loading="lazy"
@@ -324,7 +325,7 @@ export default function HomePage() {
 
               <div className="relative min-h-[300px] border-t border-[#0B1622] bg-[#0B1622] lg:col-span-6 lg:border-l lg:border-t-0">
                 <img
-                  src="/images/production-press.jpg"
+                  src={assetPath('/images/production-press.jpg')}
                   alt="Цех изготовления и вулканизации конвейерных лент ООО Русконбельт"
                   className="h-full w-full object-cover"
                   loading="lazy"

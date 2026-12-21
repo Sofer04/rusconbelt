@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -59,7 +60,7 @@ export default async function ArticleDetailPage({
           </h1>
           <p className="mt-3 text-base text-slate-600">{article.summary}</p>
           <div className="mt-6 overflow-hidden rounded-md bg-slate-100">
-            <img src={article.image} alt={article.title} className="aspect-[16/9] w-full object-cover" />
+            <img src={assetPath(article.image)} alt={article.title} className="aspect-[16/9] w-full object-cover" />
           </div>
 
           <div className="mt-8 space-y-6">

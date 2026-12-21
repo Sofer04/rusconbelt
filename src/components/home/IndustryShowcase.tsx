@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
 import { INDUSTRIES } from '@/data/industries';
 import { getCategoryBySlug } from '@/data/categories';
+import { assetPath } from '@/lib/assetPath';
 
 export function IndustryShowcase() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -92,7 +93,7 @@ export function IndustryShowcase() {
           >
             <div className="relative h-56 overflow-hidden bg-[#091C2C] sm:h-64">
               <img
-                src={active.image}
+                src={assetPath(active.image)}
                 alt={active.title}
                 className="h-full w-full object-cover"
               />

@@ -1,3 +1,5 @@
+import { assetPath } from '@/lib/assetPath';
+
 interface RusconbeltLogoProps {
   variant?: 'light' | 'dark';
   className?: string;
@@ -10,7 +12,7 @@ export function RusconbeltLogo({ variant = 'light', className = '' }: Rusconbelt
         className={`inline-flex items-center rounded-md bg-white px-3 py-1.5 ${className}`}
       >
         <img
-          src="/images/logo-rusconbelt.png"
+          src={assetPath('/images/logo-rusconbelt.png')}
           alt="ООО «Русконбельт» — Всё для конвейера"
           width={2988}
           height={528}
@@ -22,7 +24,7 @@ export function RusconbeltLogo({ variant = 'light', className = '' }: Rusconbelt
 
   return (
     <img
-      src="/images/logo-rusconbelt.png"
+      src={assetPath('/images/logo-rusconbelt.png')}
       alt="ООО «Русконбельт» — Всё для конвейера"
       width={2988}
       height={528}

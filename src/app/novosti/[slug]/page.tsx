@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -54,7 +55,7 @@ export default async function NewsDetailPage({
             {item.title}
           </h1>
           <div className="mt-6 overflow-hidden rounded-md bg-slate-100">
-            <img src={item.image} alt={item.title} className="aspect-[16/9] w-full object-cover" />
+            <img src={assetPath(item.image)} alt={item.title} className="aspect-[16/9] w-full object-cover" />
           </div>
           <div className="mt-7 space-y-4 text-base leading-relaxed text-slate-700">
             {item.paragraphs.map((p, idx) => (

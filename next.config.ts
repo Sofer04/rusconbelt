@@ -1,6 +1,8 @@
 import type { NextConfig } from 'next';
 
 const isProd = process.env.NODE_ENV === 'production';
+const isGithubPages = process.env.GITHUB_PAGES === 'true';
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 const cspDirectives = [
   "default-src 'self'",
@@ -35,20 +37,28 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  async headers() {
-    return [
-      {
-        source: '/:path*',
-        headers: securityHeaders,
-      },
-      {
-        source: '/api/:path*',
-        headers: [
-          { key: 'Cache-Control', value: 'no-store, no-cache, must-revalidate' },
-        ],
-      },
-    ];
-  },
+  ...(isGithubPages
+    ? {
+        output: 'export' as const,
+        trailingSlash: true,
+        ...(basePath ? { basePath } : {}),
+      }
+    : {
+        async headers() {
+          return [
+            {
+              source: '/:path*',
+              headers: securityHeaders,
+            },
+            {
+              source: '/api/:path*',
+              headers: [
+                { key: 'Cache-Control', value: 'no-store, no-cache, must-revalidate' },
+              ],
+            },
+          ];
+        },
+      }),
 };
 
 export default nextConfig;

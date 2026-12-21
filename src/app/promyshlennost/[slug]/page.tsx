@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -70,7 +71,7 @@ export default async function IndustryDetailPage({
           </div>
           <div className="min-h-[260px] bg-slate-100 lg:col-span-5">
             <img
-              src={industry.image}
+              src={assetPath(industry.image)}
               alt={industry.title}
               className="h-full w-full object-cover"
             />

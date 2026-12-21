@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Clock } from 'lucide-react';
@@ -36,7 +37,7 @@ export default function ArticlesListPage() {
             >
               <Link href={`/stati/${article.slug}`} className="aspect-[16/9] overflow-hidden bg-slate-100">
                 <img
-                  src={article.image}
+                  src={assetPath(article.image)}
                   alt={article.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                   loading="lazy"

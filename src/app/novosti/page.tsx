@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
@@ -35,7 +36,7 @@ export default function NewsListPage() {
             >
               <Link href={`/novosti/${item.slug}`} className="aspect-[16/9] overflow-hidden bg-slate-100">
                 <img
-                  src={item.image}
+                  src={assetPath(item.image)}
                   alt={item.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                   loading="lazy"

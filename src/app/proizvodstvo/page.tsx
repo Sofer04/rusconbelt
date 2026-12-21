@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
@@ -46,7 +47,7 @@ export default function ProductionPage() {
             </div>
             <div className="min-h-[280px] border-t border-[#1C1C1C] bg-[#1C1C1C] lg:col-span-6 lg:border-l lg:border-t-0">
               <img
-                src={PRODUCTION_DATA.image}
+                src={assetPath(PRODUCTION_DATA.image)}
                 alt="Цех производства и вулканизации конвейерных лент ООО Русконбельт"
                 className="h-full w-full object-cover"
               />

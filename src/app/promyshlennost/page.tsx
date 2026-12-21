@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
@@ -34,7 +35,7 @@ export default function IndustriesPage() {
             >
               <div className="aspect-[16/10] overflow-hidden bg-slate-100">
                 <img
-                  src={industry.image}
+                  src={assetPath(industry.image)}
                   alt={industry.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                   loading="lazy"

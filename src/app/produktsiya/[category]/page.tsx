@@ -1,3 +1,4 @@
+import { assetPath } from '@/lib/assetPath';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -83,7 +84,7 @@ export default async function CategoryPage({
 
           <div className="flex aspect-[4/3] items-center justify-center overflow-hidden rounded-xl border border-[#E2EAF1] bg-white p-5 lg:col-span-4">
             <img
-              src={category.image}
+              src={assetPath(category.image)}
               alt={category.title}
               className="max-h-full max-w-full object-contain"
             />
