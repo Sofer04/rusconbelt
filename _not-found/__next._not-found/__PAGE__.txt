@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"/rusconbelt/_next/static/chunks/19amc-rlc1zl7.js"
+3:"/rusconbelt/_next/static/chunks/3d-4px6zpy89r.js"
+4:"/rusconbelt/_next/static/chunks/3u9d7reg_37ng.js"
+5:"/rusconbelt/_next/static/chunks/1t6ljmmftdrna.js"
+6:"/rusconbelt/_next/static/chunks/3pgx1e13naudq.js"
+7:I[55578,["$2","$3","$4","$5","$6"],"AppProviders"]
+8:I[50309,["$2","$3","$4","$5","$6"],"SiteHeader"]
+9:I[81767,["$2","$3","$4","$5","$6"],"default"]
+a:I[58102,["$2","$3","$4","$5","$6"],"default"]
+b:I[72831,["$2","$3","$4","$5","$6"],"default"]
+c:I[22239,["$2","$3","$4","$5","$6"],""]
+d:I[85314,["$2","$3","$4","$5","$6"],"SiteFooter"]
+19:"ViewportBoundary"
+1a:I[70940,["$2","$3","$4","$5","$6"],"$19"]
+1b:"MetadataBoundary"
+1c:I[70940,["$2","$3","$4","$5","$6"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/rusconbelt/_next/static/chunks/43rypg80zld0q.css","style"]
+f:X
+12:X
+12:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"py-16 sm:py-24","children":["$","div",null,{"className":"container-page max-w-2xl text-center","children":[["$","p",null,{"className":"font-mono text-6xl font-bold text-[#006FAE] tabular-nums sm:text-7xl","children":"404"}],["$","h1",null,{"className":"mt-4 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl","children":"Страница не найдена"}],["$","p",null,{"className":"mt-3 text-sm leading-relaxed text-slate-600 sm:text-base","children":"Возможно, ссылка устарела или адрес введён с опечаткой. Воспользуйтесь поиском по каталогу или перейдите в один из основных разделов."}],["$","form",null,{"action":"/search","method":"get","className":"mx-auto mt-7 flex max-w-md gap-2","children":["$L14","$L15"]}],"$L16"]}]}],null,"$L17"]}],"p":"$@18","v":null,"s":"$f"}}]]
+10:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/rusconbelt/_next/static/chunks/43rypg80zld0q.css","precedence":"next"}],["$","script","script-0",{"src":"/rusconbelt/_next/static/chunks/19amc-rlc1zl7.js","async":true}],["$","script","script-1",{"src":"/rusconbelt/_next/static/chunks/3d-4px6zpy89r.js","async":true}],["$","script","script-2",{"src":"/rusconbelt/_next/static/chunks/3u9d7reg_37ng.js","async":true}],["$","script","script-3",{"src":"/rusconbelt/_next/static/chunks/1t6ljmmftdrna.js","async":true}],["$","script","script-4",{"src":"/rusconbelt/_next/static/chunks/3pgx1e13naudq.js","async":true}]],["$","html",null,{"lang":"ru","className":"r1b9nG_variable cyeDda_variable","children":["$","body",null,{"className":"flex min-h-screen flex-col antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-[#006FAE] focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg","children":"Перейти к основному содержимому"}],["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"id":"main-content","className":"flex-1","children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","div",null,{"className":"py-16 sm:py-24","children":["$","div",null,{"className":"container-page max-w-2xl text-center","children":[["$","p",null,{"className":"font-mono text-6xl font-bold text-[#006FAE] tabular-nums sm:text-7xl","children":"404"}],["$","h1",null,{"className":"mt-4 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl","children":"Страница не найдена"}],["$","p",null,{"className":"mt-3 text-sm leading-relaxed text-slate-600 sm:text-base","children":"Возможно, ссылка устарела или адрес введён с опечаткой. Воспользуйтесь поиском по каталогу или перейдите в один из основных разделов."}],["$","form",null,{"action":"/search","method":"get","className":"mx-auto mt-7 flex max-w-md gap-2","children":[["$","div",null,{"className":"relative flex-1","children":[["$","$Lb",null,{"icon":{"name":"search","size":24,"node":[["path",{"d":"m21 21-4.34-4.34","key":"14j7rj"}],["circle",{"cx":"11","cy":"11","r":"8","key":"4ej97u"}]]},"className":"pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400","aria-hidden":"true"}],["$","input",null,{"type":"search","name":"q","placeholder":"Поиск товара или артикула...","aria-label":"Поиск по каталогу","className":"w-full rounded-md border border-slate-300 bg-white py-2.5 pl-9 pr-3 text-sm text-slate-900 focus:border-[#006FAE] focus:outline-none"}]]}],["$","button",null,{"type":"submit","className":"btn-secondary shrink-0 px-4 py-2.5 text-sm","children":"Найти"}]]}],["$","div",null,{"className":"mt-8 flex flex-wrap justify-center gap-3","children":[["$","$Lc",null,{"href":"/","className":"btn-primary text-sm","children":"На главную"}],["$","$Lc",null,{"href":"/produktsiya","className":"btn-outline text-sm","children":["Каталог (17 категорий)",["$","$Lb",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"h-4 w-4","aria-hidden":"true"}]]}],["$","$Lc",null,{"href":"/kontakty","className":"btn-outline text-sm","children":"Контакты"}]]}]]}]}],[]]}]}],["$","$Ld",null,{}]]}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Конвейерные ленты, приводные ремни и комплектующие | ООО «Русконбельт»"}],["$","meta","1",{"name":"description","content":"Производство конвейерных лент на заказ в Москве, поставка приводных ремней, цепей, мотор-барабанов Interroll, замков и выездной монтаж 24/7 по всей России."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","3",{"name":"googlebot","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://sofer04.github.io/"}],["$","meta","5",{"property":"og:title","content":"Конвейерные ленты, приводные ремни и комплектующие | ООО «Русконбельт»"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}],null]}],"$L27"]}],"p":"$@28","v":null,"s":"$f"}},"u":"$@29","b":"knHPU6ULHu82GBuJHIypF"}
+2a:I[70940,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+2c:I[8051,["$2","$3","$4","$5","$6"],"IconMark"]
+14:["$","div",null,{"className":"relative flex-1","children":[["$","$Lb",null,{"icon":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:children:1:props:children:props:notFound:0:props:children:props:children:3:props:children:0:props:children:0:props:icon","className":"pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400","aria-hidden":"true"}],["$","input",null,{"type":"search","name":"q","placeholder":"Поиск товара или артикула...","aria-label":"Поиск по каталогу","className":"w-full rounded-md border border-slate-300 bg-white py-2.5 pl-9 pr-3 text-sm text-slate-900 focus:border-[#006FAE] focus:outline-none"}]]}]
+15:["$","button",null,{"type":"submit","className":"btn-secondary shrink-0 px-4 py-2.5 text-sm","children":"Найти"}]
+16:["$","div",null,{"className":"mt-8 flex flex-wrap justify-center gap-3","children":[["$","$Lc",null,{"href":"/","className":"btn-primary text-sm","children":"На главную"}],["$","$Lc",null,{"href":"/produktsiya","className":"btn-outline text-sm","children":["Каталог (17 категорий)",["$","$Lb",null,{"icon":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:children:1:props:children:props:notFound:0:props:children:props:children:4:props:children:1:props:children:1:props:icon","className":"h-4 w-4","aria-hidden":"true"}]]}],["$","$Lc",null,{"href":"/kontakty","className":"btn-outline text-sm","children":"Контакты"}]]}]
+17:["$","$L2a",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+1e:["$","meta","6",{"property":"og:description","content":"Производство конвейерных лент на заказ в Москве, поставка приводных ремней, цепей, мотор-барабанов Interroll, замков и выездной монтаж 24/7 по всей России."}]
+1f:["$","meta","7",{"property":"og:site_name","content":"ООО «Русконбельт»"}]
+20:["$","meta","8",{"property":"og:locale","content":"ru_RU"}]
+21:["$","meta","9",{"property":"og:type","content":"website"}]
+22:["$","meta","10",{"name":"twitter:card","content":"summary"}]
+23:["$","meta","11",{"name":"twitter:title","content":"Конвейерные ленты, приводные ремни и комплектующие | ООО «Русконбельт»"}]
+24:["$","meta","12",{"name":"twitter:description","content":"Производство конвейерных лент на заказ в Москве, поставка приводных ремней, цепей, мотор-барабанов Interroll, замков и выездной монтаж 24/7 по всей России."}]
+25:["$","link","13",{"rel":"icon","href":"/rusconbelt/favicon.ico?favicon.3j-wpz2ci6n1x.ico","sizes":"120x120","type":"image/x-icon"}]
+26:["$","$L2c","14",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+f:300
+2b:null
+29:true
+f:C
+11:"$undefined"
+e:"$undefined"
+28:"$undefined"
+18:"$undefined"

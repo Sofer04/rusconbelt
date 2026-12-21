@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fnovosti\u002F[slug]","\u002Fproduktsiya\u002F[category]","\u002Fproduktsiya\u002F[category]\u002F[subcategory]","\u002Fpromyshlennost\u002F[slug]","\u002Fstati\u002F[slug]","\u002Ftovar\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
